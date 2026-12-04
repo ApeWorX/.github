@@ -5,7 +5,7 @@ on:
 
 # NOTE: Use as follows:
 #  on:
-#    pull_request_target:
+#    pull_request:
 #      types:
 #      - opened
 #      - edited
@@ -20,6 +20,8 @@ on:
 #      uses: ApeWorX/.github/.github/workflows/prtitle.yaml@main
 #
 # The required status check is then named `check-title / check`.
+# Do not use `pull_request_target`: fork PRs get a read-only token under
+# `pull_request`, and `pull_request_target` must not be used.
 #
 # No `inputs:` on purpose: a called workflow inherits the caller's event context,
 # so the title is read from `github.event.pull_request.title` here rather than
