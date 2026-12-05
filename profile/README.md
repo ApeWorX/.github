@@ -37,6 +37,8 @@ The Collective also maintains foundational Ethereum Python packages previously c
 
 Visit our [documentation hub](https://docs.apeworx.io) for Ape, Silverback, web3.py, plugins, and other maintained packages.
 
+Using an AI coding assistant? Point it at [ApeWorX/skills](https://github.com/ApeWorX/skills) to help it get started with our projects.
+
 Questions, ideas, and support live in [GitHub Discussions](https://github.com/orgs/ApeWorX/discussions). Announcements are posted on [@ApeFramework](https://x.com/ApeFramework).
 
 To contribute code or docs, start with the [contributing guide](https://github.com/ApeWorX/.github/blob/main/CONTRIBUTING.md).
