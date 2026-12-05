@@ -47,5 +47,12 @@ jobs:
     - name: Check PR Title
       env:
         PR_TITLE: ${{ github.event.pull_request.title }}
-      # `--` so a title starting with `-` is never parsed as an option
-      run: uvx commitlint==2.0.0 -- "$PR_TITLE"
+        PR_NUMBER: ${{ github.event.pull_request.number }}
+      # NOTE: Lint the header exactly as the squash merge commit will read it,
+      #       since GitHub appends ` (#<PR number>)` to the PR title. Otherwise
+      #       a title that passes here can exceed the 72-character limit in the
+      #       Commit Message check once merged.
+      # NOTE: commitlint 2.x skips the length check unless `--max-header-length`
+      #       is set, so set it to match the Commit Message check.
+      # NOTE: Add `--` so a title starting with `-` is never parsed as an option.
+      run: uvx commitlint==2.0.0 --max-header-length 72 -- "$PR_TITLE (#$PR_NUMBER)"
