@@ -1,8 +1,10 @@
 # Welcome, Apes!
 
-We are the [ApeWorX Collective](https://apeworx.io), a group of infrastructure engineers, smart-contract developers, and Python maintainers stewarding open-source tooling for Ethereum.
+We are the [ApeWorX Collective](https://apeworx.io), a group of infrastructure engineers, smart-contract developers, and data scientists stewarding open-source Python tooling for Ethereum and other Web3 ecosystems.
 
-The Collective exists to keep that tooling maintained in the open for the developers, researchers, and protocol teams who rely on it — from [web3.py](https://github.com/ApeWorX/web3.py) and its sibling libraries to [Ape Framework](https://apeworx.io/framework) and [Silverback](https://apeworx.io/silverback). For more background, see [Introducing the ApeWorX Collective](https://paragraph.com/@apeworx/introducing-the-apeworx-collective).
+The Collective exists to keep that tooling maintained in the open for the developers, researchers, and protocol teams who rely on it — from [web3.py](https://github.com/ApeWorX/web3.py) and its sibling libraries to [Ape Framework](https://apeworx.io/framework) and [Silverback](https://apeworx.io/silverback).
+
+For more background, see [Introducing the ApeWorX Collective](https://paragraph.com/@apeworx/introducing-the-apeworx-collective).
 
 [![Twitter][twitter-badge]][twitter-url]
 
@@ -10,13 +12,14 @@ The Collective exists to keep that tooling maintained in the open for the develo
 
 ### web3.py
 
-[web3.py](https://github.com/ApeWorX/web3.py) is a lower-level Python client library for Ethereum, and the most widely used one, with over 4 million monthly downloads. It is a dependable foundation for reading chain data, sending transactions, and working with contracts.
+[web3.py](https://github.com/ApeWorX/web3.py) is the most widely used lower-level Python client library for Ethereum, with over 4 million monthly downloads. It is a dependable foundation for connecting to RPCs, reading raw chain data, and sending transactions on-chain.
 
 To get started, see the [web3.py documentation](https://web3py.readthedocs.io/).
 
 ### Ape Framework
 
-[Ape](https://github.com/ApeWorX/ape) is an easy-to-use Web3 development tool. You can compile, test, and interact with smart contracts in one workflow. With a [modular plugin system](https://docs.apeworx.io/ape/stable/userguides/quickstart.html#plugin-system), Ape supports multiple contract languages, chains, accounts, explorers, and developer services. You can also use Ape to build more sophisticated Web3-enabled services and apps, alongside other Python frameworks such as FastAPI.
+[Ape](https://github.com/ApeWorX/ape) is an easy-to-use Web3 development tool. You can compile, test, and interact with smart contracts in one workflow. With a [modular plugin system](https://docs.apeworx.io/ape/stable/userguides/quickstart.html#plugin-system), Ape supports multiple contract languages, chains, accounts, explorers, and developer services.
+You can also use Ape to build more sophisticated Web3-enabled SDKs, devtools, web services, and apps, alongside other Python frameworks such as Click and FastAPI.
 
 To get started, see the [Ape documentation](https://docs.apeworx.io/ape) or `pip install eth-ape`.
 
