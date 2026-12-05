@@ -1,46 +1,44 @@
 # Welcome, Apes!
 
-We are [ApeWorX LTD](https://apeworx.io), a collective of infrastructure engineers, smart-contract devs, and Web3-curious folks,
-building the next generation of Python tooling and infrastructure to support your next great idea.
-Our suite of open source projects and developer tools, educational content, and hosted services aims to guide you along your
-journey from idea to production, supporting you beyond the launch to ensure you build the highest quality projects.
+We are the [ApeWorX Collective](https://apeworx.io), a group of infrastructure engineers, smart-contract developers, and Python maintainers stewarding open-source tooling for Ethereum.
 
-Come chat with us online on Discord or X (twitter) to stay up to date on new releases, plugins, and tutorials!
+The Collective exists to keep that tooling maintained in the open for the developers, researchers, and protocol teams who rely on it — from [web3.py](https://github.com/ApeWorX/web3.py) and its sibling libraries to [Ape Framework](https://apeworx.io/framework) and [Silverback](https://apeworx.io/silverback). For more background, see [Introducing the ApeWorX Collective](https://paragraph.com/@apeworx/introducing-the-apeworx-collective).
 
-[![Discord chat][discord-badge]][discord-url]
 [![Twitter][twitter-badge]][twitter-url]
 
-## Our Projects
+## Projects
 
-### Ape
+### web3.py
 
-[Ape Framework](https://apeworx.io/framework) is an easy-to-use Web3 development tool.
-Users can compile, test, and interact with smart contracts all in one command line session.
-With our [modular plugin system](https://docs.apeworx.io/ape/stable/userguides/quickstart.html#plugin-system),
-Ape supports multiple smart contract languages, chains, developer tools/services, and more!
+[web3.py](https://github.com/ApeWorX/web3.py) is a lower-level Python client library for Ethereum, and the most widely used one, with over 4 million monthly downloads. It is a dependable foundation for reading chain data, sending transactions, and working with contracts.
+
+To get started, see the [web3.py documentation](https://web3py.readthedocs.io/).
+
+### Ape Framework
+
+[Ape](https://github.com/ApeWorX/ape) is an easy-to-use Web3 development tool. You can compile, test, and interact with smart contracts in one workflow. With a [modular plugin system](https://docs.apeworx.io/ape/stable/userguides/quickstart.html#plugin-system), Ape supports multiple contract languages, chains, accounts, explorers, and developer services. You can also use Ape to build more sophisticated Web3-enabled services and apps, alongside other Python frameworks such as FastAPI.
+
+To get started, see the [Ape documentation](https://docs.apeworx.io/ape) or `pip install eth-ape`.
 
 ### Silverback
 
-[Silverback](https://apeworx.io/silverback) lets you create and deploy your own Python bots that respond to on-chain events.
-The Silverback library leverages Ape Framework as well as its ecosystem of plugins and packages to enable you to develop
-simple-yet-sophisticated automated applications that can listen and respond to live chain data in real time.
-To get started developing with Silverback, check out our [Quickstart Userguide](https://docs.apeworx.io/silverback/stable/userguides/quickstart)
-or visit [https://silverback.apeworx.io](https://silverback.apeworx.io) to sign up for the Silverback cloud-hosted application platform.
+[Silverback](https://github.com/ApeWorX/silverback) lets you create Python bots that respond to on-chain events in real time. The library builds on Ape and its plugins, so the same projects, networks, and accounts you use for development can drive automation.
 
-## Resources
+To get started, see the [Silverback documentation](https://docs.apeworx.io/silverback).
 
-Visit our [technical documentation hub](https://docs.apeworx.io) to get a deeper understanding of Ape, Silverback and our other OSS packages.
+### Ethereum Python libraries
 
-<!-- Read our [academic platform](https://academy.apeworx.io/) to help master the Ape Framework with tutorials and challenges. -->
+The Collective also maintains foundational Ethereum Python packages previously cared for by the Ethereum Foundation's Snake Charmers, including [`eth-account`](https://github.com/ApeWorX/eth-account), [`eth-abi`](https://github.com/ApeWorX/eth-abi), [`eth-tester`](https://github.com/ApeWorX/eth-tester), [`py-geth`](https://github.com/ApeWorX/py-geth), and [related libraries](https://github.com/orgs/ApeWorX/repositories). These packages are widely used in their own right, and they underpin Ape, Silverback, and web3.py.
 
-## Contributing
+## Get involved
 
-To get started with working on our codebases, check out our [contributing guide](https://github.com/ApeWorX/.github/blob/main/CONTRIBUTING.md).
+Visit our [documentation hub](https://docs.apeworx.io) for Ape, Silverback, web3.py, plugins, and other maintained packages.
 
-Join the ApeWorX [Discord][discord-url] if you have any questions.
+Questions, ideas, and support live in [GitHub Discussions](https://github.com/orgs/ApeWorX/discussions). Announcements are posted on [@ApeFramework](https://x.com/ApeFramework).
 
+To contribute code or docs, start with the [contributing guide](https://github.com/ApeWorX/.github/blob/main/CONTRIBUTING.md).
 
-[discord-badge]: https://img.shields.io/discord/922917176040640612.svg?logo=discord&style=flat-square
-[discord-url]: https://discord.gg/apeworx
+If you want to help fund maintenance, you can sponsor the Collective on [GitHub Sponsors](https://github.com/sponsors/ApeWorX) or [Open Collective](https://opencollective.com/apeworx).
+
 [twitter-badge]: https://img.shields.io/twitter/follow/ApeFramework
 [twitter-url]: https://x.com/ApeFramework
